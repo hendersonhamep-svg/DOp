@@ -1,0 +1,27 @@
+.block1,.block2,.block3
+{
+    height: 55px;
+    margin-bottom: 10px;
+}
+body{
+    background-color: rgb(49, 48, 48);
+}
+.box{
+    width: 1000px;
+    
+}
+.block1{
+    background-color: red;
+}
+.block2{
+    background-color: rgb(255, 255, 255);
+    position:absolute;
+    width: 200px;
+    height: 100px;
+    top: 0;
+    left: 0;
+    top: 100px;
+}
+.block3{
+    background-color: aqua;
+}
